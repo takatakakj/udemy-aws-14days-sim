@@ -22,7 +22,7 @@
       }
     ?>
 
-    <h2 class="text-center mt-3 mb-5">Simple Blog - Day13だとよ</h2>
+    <h2 class="text-center mt-3 mb-5">Simple Blog - Day13 - code series</h2>
     <div class="container">
 
       <?php foreach ($posts as $post) : ?>
