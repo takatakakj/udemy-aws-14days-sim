@@ -9,7 +9,7 @@
     <?php
       try {
         # TODO: 各自の RDS エンドポイントに変更する
-        $dbh = new PDO('udemy-aws-14days-mysql.cimtsdzwbbt8.ap-northeast-1.rds.amazonaws.com;dbname=simple_blog', "simple_blog_user", "User!1234");
+        $dbh = new PDO('mysql:host=udemy-aws-14days-mysql.cimtsdzwbbt8.ap-northeast-1.rds.amazonaws.com;dbname=simple_blog', "simple_blog_user", "User!1234");
 
         $sth = $dbh->prepare("SELECT * from posts");
         $sth->execute();
@@ -22,7 +22,7 @@
       }
     ?>
 
-    <h2 class="text-center mt-3 mb-5">Simple Blog - Day13</h2>
+    <h2 class="text-center mt-3 mb-5">Simple Blog</h2>
     <div class="container">
 
       <?php foreach ($posts as $post) : ?>
